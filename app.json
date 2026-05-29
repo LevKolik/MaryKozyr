@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Геолокация",
+    "slug": "device-location-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Приложению нужен доступ к геолокации, чтобы показать ваши координаты, адрес и карту."
+      }
+    },
+    "android": {
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#18202b"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
